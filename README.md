@@ -19,7 +19,7 @@
 
 <div align="center">
 
-### ⚡ A little about what I build
+###  A little about what I build
 
 <img src="https://img.shields.io/badge/🤖_AI_Engineering-RAG_%7C_LLMs_%7C_Agents-7c3aed?style=for-the-badge" />
 <img src="https://img.shields.io/badge/⚙️_Backend-Distributed_Systems-2563eb?style=for-the-badge" />
